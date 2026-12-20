@@ -40,7 +40,7 @@ function App() {
           <div className="hero-copy">
             <p className="eyebrow">A LITTLE SPACE TO BEGIN</p>
             <h1>
-              Make room forthe small things that lead to
+              Make room forthe small things that lead aklsjdf
               <br />
               <span>good ideas.</span>
             </h1>
